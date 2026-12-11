@@ -1,0 +1,1256 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>THE IONS 2026 | Invitación de Graduación</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #090909;
+    --black-soft: #111111;
+    --gold: #c9a45c;
+    --gold-light: #e8d19b;
+    --cream: #f2eadb;
+    --gray: #aaa39a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.gold-line {
+    width: 65px;
+    height: 1px;
+    background: var(--gold);
+    margin: 22px auto;
+}
+
+/* NAVEGACIÓN */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(9,9,9,.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,164,92,.15);
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    font-size: 17px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #ddd;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold-light);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0,0,0,.42), rgba(0,0,0,.82)),
+        url("foto-inicio.jpg") center/cover no-repeat;
+    padding: 130px 20px 70px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(201,164,92,.5);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 850px;
+    animation: appear 1.5s ease;
+}
+
+.eyebrow {
+    color: var(--gold-light);
+    font-size: 12px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(48px, 9vw, 100px);
+    font-weight: 500;
+    letter-spacing: 7px;
+    color: #f6e6bf;
+    margin: 22px 0 10px;
+    text-shadow: 0 5px 30px #000;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3vw, 30px);
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    color: #e0d8ca;
+    margin-top: 22px;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.hero-date {
+    color: var(--gold-light);
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
+
+.gold-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 28px;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+/* SECCIONES GENERALES */
+
+section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(30px, 5vw, 46px);
+    color: var(--cream);
+}
+
+.section-title p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+/* INVITACIÓN */
+
+.invitation {
+    background: var(--black-soft);
+    text-align: center;
+}
+
+.invitation-text {
+    max-width: 750px;
+    margin: auto;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(19px, 3vw, 25px);
+    line-height: 1.9;
+    color: #e5dccc;
+}
+
+.invitation-text strong {
+    color: var(--gold-light);
+    font-weight: 400;
+}
+
+/* ESENCIA */
+
+.essence {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.essence-image {
+    height: 500px;
+    overflow: hidden;
+    border: 1px solid rgba(201,164,92,.4);
+}
+
+.essence-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s;
+}
+
+.essence-image:hover img {
+    transform: scale(1.04);
+}
+
+.essence-copy span {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.essence-copy h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.essence-copy p {
+    color: #bdb5a9;
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* CUENTA REGRESIVA */
+
+.countdown-section {
+    text-align: center;
+    background:
+        linear-gradient(rgba(0,0,0,.86), rgba(0,0,0,.9)),
+        url("foto-esencia.jpg") center/cover fixed;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.time-box {
+    width: 115px;
+    padding: 23px 10px;
+    border: 1px solid rgba(201,164,92,.5);
+    background: rgba(0,0,0,.4);
+}
+
+.time-box strong {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    color: var(--gold-light);
+    font-weight: 400;
+}
+
+.time-box span {
+    display: block;
+    color: #c6bba8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+/* EVENTO */
+
+.event {
+    background: var(--black-soft);
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.event-card {
+    border: 1px solid rgba(201,164,92,.3);
+    padding: 35px 20px;
+    text-align: center;
+    transition: .3s;
+}
+
+.event-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.event-icon {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.event-card h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold-light);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.event-card p {
+    font-size: 13px;
+    color: #c9c0b4;
+    line-height: 1.8;
+}
+
+/* INTEGRANTES */
+
+.members {
+    background: var(--black);
+}
+
+.members-panel {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid rgba(201,164,92,.35);
+    background:
+        radial-gradient(ellipse at top, rgba(201,164,92,.07), transparent 65%),
+        #0c0c0c;
+}
+
+.members-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.members-heading span {
+    color: var(--gold-light);
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.members-heading .gold-line {
+    margin: 12px auto;
+}
+
+.members-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.members-list {
+    list-style: none;
+}
+
+.members-list li {
+    color: #e2ddd4;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    line-height: 1.75;
+    padding-left: 15px;
+    position: relative;
+}
+
+.members-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+}
+
+.members-decoration {
+    text-align: center;
+    font-size: 42px;
+    margin-top: 25px;
+}
+
+/* PADRINOS Y ASESOR */
+
+.authorities {
+    background: var(--black-soft);
+}
+
+.authority-grid {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.authority-card {
+    padding: 38px 20px;
+    text-align: center;
+    border: 1px solid rgba(201,164,92,.35);
+    background: #101010;
+    transition: .3s;
+}
+
+.authority-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.authority-card .icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.authority-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.authority-card p {
+    font-family: 'Playfair Display', serif;
+    color: var(--cream);
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* INSTITUTO */
+
+.institute {
+    text-align: center;
+    background: #090909;
+}
+
+.institute-name {
+    max-width: 850px;
+    margin: auto;
+    font-family: 'Cinzel', serif;
+    color: var(--gold-light);
+    font-size: clamp(18px, 3vw, 25px);
+    line-height: 1.7;
+}
+
+.institute-career {
+    color: #c6bdb0;
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+/* GALERÍA */
+
+.gallery {
+    background: var(--black-soft);
+}
+
+.gallery-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 13px;
+}
+
+.gallery-item {
+    height: 260px;
+    overflow: hidden;
+    border: 1px solid rgba(201,164,92,.25);
+    cursor: pointer;
+    background: #171717;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s, opacity .4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+    opacity: .8;
+}
+
+/* VISOR DE FOTOS */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 300;
+    inset: 0;
+    background: rgba(0,0,0,.95);
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 92%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 1px solid var(--gold);
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: var(--gold-light);
+    font-size: 38px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* UBICACIÓN */
+
+.location {
+    text-align: center;
+    background: var(--black);
+}
+
+.location p {
+    color: #c8c0b5;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* DESPEDIDA */
+
+.closing {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    background:
+        linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.85)),
+        url("foto-final.jpg") center/cover no-repeat;
+}
+
+.closing-content {
+    max-width: 800px;
+    padding: 30px;
+}
+
+.closing h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--gold-light);
+    font-size: clamp(38px, 7vw, 75px);
+    letter-spacing: 5px;
+    font-weight: 400;
+}
+
+.closing p {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-top: 20px;
+    color: #eee1c9;
+}
+
+/* MÚSICA */
+
+.music-button {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 150;
+    background: #17130b;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    border-radius: 50px;
+    padding: 13px 19px;
+    cursor: pointer;
+    box-shadow: 0 5px 25px rgba(0,0,0,.4);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.music-button:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #050505;
+    border-top: 1px solid rgba(201,164,92,.2);
+}
+
+footer p {
+    color: #9e968a;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer strong {
+    color: var(--gold-light);
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+}
+
+/* ANIMACIONES */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #090909;
+        padding: 25px;
+        flex-direction: column;
+        border-bottom: 1px solid rgba(201,164,92,.3);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .essence {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .essence-image {
+        height: 380px;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .authority-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item {
+        height: 230px;
+    }
+}
+
+@media (max-width: 550px) {
+    section {
+        padding: 75px 6%;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+
+    .members-panel {
+        padding: 22px 14px;
+    }
+
+    .members-columns {
+        gap: 12px;
+    }
+
+    .members-list li {
+        font-size: 11px;
+        line-height: 1.8;
+        padding-left: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    .gallery-grid {
+        gap: 8px;
+    }
+
+    .gallery-item {
+        height: 170px;
+    }
+
+    .time-box {
+        width: 90px;
+        padding: 18px 5px;
+    }
+
+    .time-box strong {
+        font-size: 27px;
+    }
+
+    .countdown {
+        gap: 9px;
+    }
+
+    .closing {
+        min-height: 60vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#inicio" class="logo">THE IONS</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+
+    <nav id="navMenu">
+        <a href="#inicio">INICIO</a>
+        <a href="#esencia">ESENCIA</a>
+        <a href="#evento">EVENTO</a>
+        <a href="#integrantes">INTEGRANTES</a>
+        <a href="#galeria">GALERÍA</a>
+    </nav>
+</header>
+
+<!-- PORTADA: FOTO 1 -->
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <span class="eyebrow">Una etapa termina, una historia comienza</span>
+
+        <h1>THE IONS 2026</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>Tecnología de Análisis Químico</h2>
+
+        <p>Instituto de Educación Superior Tecnológico Público</p>
+        <p>Andrés Avelino Cáceres Dorregaray</p>
+
+        <div class="hero-date">09 · ENERO · 2027</div>
+
+        <a href="#invitacion" class="gold-button">DESCUBRIR INVITACIÓN</a>
+    </div>
+</section>
+
+<!-- INVITACIÓN -->
+<section class="invitation reveal" id="invitacion">
+    <div class="section-title">
+        <span>UNA OCASIÓN ESPECIAL</span>
+        <h2>Tenemos el honor de invitarte</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <p class="invitation-text">
+        Después de tantos aprendizajes, desafíos y momentos inolvidables,
+        llega el momento de celebrar una meta alcanzada.
+        <br><br>
+        Queremos compartir contigo este día tan especial,
+        porque cada paso de este camino también guarda recuerdos
+        de las personas que estuvieron a nuestro lado.
+        <br><br>
+        <strong>¡Acompáñanos a celebrar nuestra graduación!</strong>
+    </p>
+</section>
+
+<!-- NUESTRA ESENCIA: FOTO 2 -->
+<section class="essence reveal" id="esencia">
+    <div class="essence-image">
+        <img src="foto-esencia.jpg" alt="Fotografía de nuestra promoción THE IONS 2026">
+    </div>
+
+    <div class="essence-copy">
+        <span>THE IONS 2026</span>
+        <h2>Nuestra esencia</h2>
+        <div class="gold-line" style="margin-left:0"></div>
+
+        <p>
+            Somos una promoción que comparte más que una carrera:
+            compartimos experiencias, esfuerzo, amistad y sueños.
+            Cada práctica, cada reto y cada aprendizaje nos ayudó
+            a construir el camino que hoy celebramos.
+            <br><br>
+            Nos llevamos conocimientos, recuerdos y la satisfacción
+            de haber llegado juntos hasta aquí.
+        </p>
+    </div>
+</section>
+
+<!-- CUENTA REGRESIVA -->
+<section class="countdown-section reveal">
+    <div class="section-title">
+        <span>EL MOMENTO SE ACERCA</span>
+        <h2>Cuenta regresiva</h2>
+        <p>Falta cada vez menos para celebrar este gran día.</p>
+    </div>
+
+    <div class="countdown">
+        <div class="time-box">
+            <strong id="days">00</strong>
+            <span>DÍAS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>HORAS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>MINUTOS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>SEGUNDOS</span>
+        </div>
+    </div>
+</section>
+
+<!-- DETALLES DEL EVENTO -->
+<section class="event reveal" id="evento">
+    <div class="section-title">
+        <span>RESERVA LA FECHA</span>
+        <h2>Detalles del evento</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <div class="event-grid">
+        <div class="event-card">
+            <div class="event-icon">📅</div>
+            <h3>FECHA</h3>
+            <p>Sábado<br>09 de enero de 2027</p>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">🕐</div>
+            <h3>HORA</h3>
+            <p>1:00 p. m.</p>
+        </div>
+
+        <div class="event-card">
+            <div class="event-icon">📍</div>
+            <h3>LUGAR</h3>
+            <p>El Huarangal<br>Sta. Rosa 987, Huancayo</p>
+        </div>
+    </div>
+
+    <div style="text-align:center">
+        <a class="gold-button"
+           href="https://www.google.com/maps/search/?api=1&query=El+Huarangal+Sta.+Rosa+987+Huancayo"
+           target="_blank" rel="noopener">
+            VER UBICACIÓN
+        </a>
+    </div>
+</section>
+
+<!-- INTEGRANTES -->
+<section class="members reveal" id="integrantes">
+    <div class="section-title">
+        <span>QUIÉNES SOMOS</span>
+        <h2>Integrantes de la promoción</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <div class="members-panel">
+        <div class="members-heading">
+            <span>INTEGRANTES DE LA PROMOCIÓN</span>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="members-columns">
+            <ul class="members-list">
+                <li>Araujo Yangali Flor Milagros</li>
+                <li>Barrera Cayetano Yanira Damorin</li>
+                <li>Cuytupac Musuchanca Franklin</li>
+                <li>De La Cruz Soriano Mashiel Alejandra</li>
+                <li>Gerardine Paitan Saul Caleb</li>
+                <li>Gonzales Porras Jhenifer</li>
+                <li>Guerreros Alipazaga Antony Paul</li>
+                <li>Hidalgo Soto Daniel</li>
+                <li>Huaranga Arzapalo Yomar Ladimiro</li>
+                <li>Luna Gomez Emerson Jair</li>
+                <li>Munive Meza Franco Erick</li>
+            </ul>
+
+            <ul class="members-list">
+                <li>Muñoz Maravi Jhefferson</li>
+                <li>Pacco Rodrigo Yanely Karen</li>
+                <li>Pedroza Lanazca Britner</li>
+                <li>Quispe Meza Aliceida</li>
+                <li>Quispe Taype Mayra Carol</li>
+                <li>Rojas Uscamayta Asumy Sarai</li>
+                <li>Sedano Zapatero Joel Brener</li>
+                <li>Vasquez Cano Gildayna Esperanza</li>
+                <li>Vilcas Cordova Jade</li>
+                <li>Villaverde Aliaga Grecia</li>
+                <li>Yaranga Quispe Shadya Nicole</li>
+            </ul>
+        </div>
+
+        <div class="members-decoration">🎓</div>
+    </div>
+</section>
+
+<!-- PADRINOS Y ASESOR -->
+<section class="authorities reveal" id="autoridades">
+    <div class="section-title">
+        <span>AGRADECIMIENTO ESPECIAL</span>
+        <h2>Nuestros padrinos y asesor</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <div class="authority-grid">
+        <div class="authority-card">
+            <div class="icon">🎓</div>
+            <h3>PADRINO</h3>
+            <p>Alcalde Arturo Savala Ore</p>
+        </div>
+
+        <div class="authority-card">
+            <div class="icon">🏅</div>
+            <h3>PADRINO</h3>
+            <p>Ingeniero Antonio Quispe Huincho</p>
+        </div>
+
+        <div class="authority-card">
+            <div class="icon">📚</div>
+            <h3>ASESOR</h3>
+            <p>Irvin Laurente Galarza</p>
+        </div>
+    </div>
+</section>
+
+<!-- INSTITUTO -->
+<section class="institute reveal">
+    <div class="section-title">
+        <span>NUESTRA FORMACIÓN</span>
+        <h2>Orgullo de nuestra institución</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <p class="institute-name">
+        Instituto de Educación Superior Tecnológico Público
+        Andrés Avelino Cáceres Dorregaray
+    </p>
+
+    <p class="institute-career">Tecnología de Análisis Químico</p>
+</section>
+
+<!-- GALERÍA: FOTOS 3 A 10 -->
+<section class="gallery reveal" id="galeria">
+    <div class="section-title">
+        <span>RECUERDOS QUE PERDURAN</span>
+        <h2>Nuestra galería</h2>
+        <p>Momentos que forman parte de nuestra historia.</p>
+        <div class="gold-line"></div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="foto1.jpg" alt="Recuerdo de la promoción, fotografía 1" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto2.jpg" alt="Recuerdo de la promoción, fotografía 2" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto3.jpg" alt="Recuerdo de la promoción, fotografía 3" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto4.jpg" alt="Recuerdo de la promoción, fotografía 4" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto5.jpg" alt="Recuerdo de la promoción, fotografía 5" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto6.jpg" alt="Recuerdo de la promoción, fotografía 6" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto7.jpg" alt="Recuerdo de la promoción, fotografía 7" loading="lazy">
+        </div>
+
+        <div class="gallery-item">
+            <img src="foto8.jpg" alt="Recuerdo de la promoción, fotografía 8" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="location reveal">
+    <div class="section-title">
+        <span>TE ESPERAMOS</span>
+        <h2>Compartamos este momento</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <p>
+        El Huarangal<br>
+        Sta. Rosa 987, Huancayo<br>
+        09 de enero de 2027 · 1:00 p. m.
+    </p>
+
+    <a class="gold-button"
+       href="https://www.google.com/maps/search/?api=1&query=El+Huarangal+Sta.+Rosa+987+Huancayo"
+       target="_blank" rel="noopener">
+        CÓMO LLEGAR
+    </a>
+</section>
+
+<!-- CIERRE: FOTO 11 -->
+<section class="closing reveal">
+    <div class="closing-content">
+        <span class="eyebrow">UN CAPÍTULO QUE SIEMPRE RECORDaremos</span>
+        <div class="gold-line"></div>
+        <h2>THE IONS 2026</h2>
+        <p>El comienzo de nuevos sueños y grandes historias.</p>
+        <div class="hero-date">¡GRACIAS POR SER PARTE DE NUESTRA HISTORIA!</div>
+    </div>
+</section>
+
+<footer>
+    <p><strong>THE IONS 2026</strong></p>
+    <p style="margin-top:10px">Tecnología de Análisis Químico · Promoción 2026</p>
+</footer>
+
+<!-- BOTÓN DE MÚSICA -->
+<audio id="backgroundMusic" loop preload="none">
+    <source src="kilometros.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-button" id="musicButton">
+    ♫ Activar música
+</button>
+
+<!-- VISOR DE GALERÍA -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">×</button>
+    <img src="" alt="Fotografía ampliada" id="lightboxImage">
+</div>
+
+<script>
+// MENÚ PARA CELULAR
+
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+
+menuBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("open");
+});
+
+document.querySelectorAll("#navMenu a").forEach(link => {
+    link.addEventListener("click", () => {
+        navMenu.classList.remove("open");
+    });
+});
+
+// CUENTA REGRESIVA
+
+const eventDate = new Date("2027-01-09T13:00:00-05:00").getTime();
+
+function updateCountdown() {
+    const now = Date.now();
+    const difference = eventDate - now;
+
+    if (difference <= 0) {
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+        return;
+    }
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((difference / (1000 * 60)) % 60);
+    const seconds = Math.floor((difference / 1000) % 60);
+
+    document.getElementById("days").textContent = String(days).padStart(2, "0");
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// MÚSICA
+
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+musicButton.addEventListener("click", async () => {
+    if (music.paused) {
+        try {
+            await music.play();
+            musicButton.textContent = "♫ Pausar música";
+        } catch (error) {
+            musicButton.textContent = "No se pudo reproducir";
+            console.error("Error al reproducir la música:", error);
+        }
+    } else {
+        music.pause();
+        musicButton.textContent = "♫ Activar música";
+    }
+});
+
+// GALERÍA AMPLIABLE
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxClose = document.getElementById("lightboxClose");
+
+document.querySelectorAll(".gallery-item img").forEach(img => {
+    img.addEventListener("click", () => {
+        lightboxImage.src = img.src;
+        lightboxImage.alt = img.alt;
+        lightbox.classList.add("active");
+    });
+});
+
+function closeLightbox() {
+    lightbox.classList.remove("active");
+    lightboxImage.src = "";
+}
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeLightbox();
+    }
+});
+
+// ANIMACIONES AL DESPLAZARSE
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>
